@@ -27,30 +27,31 @@
 
 ## Avancement global
 
-| Partie | Progression (cases cochées / total) |
-|---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
-| 7. Application web (Flight MVC) | / 7 |
-| 8. Finalisation | / 5 |
+| Partie                                 | Progression (cases cochées / total) |
+| -------------------------------------- | ----------------------------------- |
+| 0. Préparation                         | 1/ 6                                |
+| 1. Conception de la base               | / 8                                 |
+| 2. Jeu de données de test              | / 6                                 |
+| 3. Saisie des tournées                 | / 5                                 |
+| 4. Requêtes : bénéfices et rentabilité | / 6                                 |
+| 5. Pannes et disponibilité             | / 5                                 |
+| 6. Salaire des livreurs                | / 7                                 |
+| 7. Application web (Flight MVC)        | / 7                                 |
+| 8. Finalisation                        | / 5                                 |
 
 ---
 
 ## 0. Préparation
 
-| ✔   | Tâche                                                                      | Qui      | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------- | -------- | ------- | -------- |
-| [x] | Dépôt Git créé et partagé avec l'enseignant                                | Sarobidy | Fait    |          |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |          | À faire |          |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        |          | À faire |          |
-| [ ] | Connexion à la base configurée et testée                                   |          | À faire |          |
-| [ ] | Répartition des tâches entre les deux membres du binôme                    |          | À faire |          |
-| [ ] | Lecture complète du sujet et liste des questions au besoin                 |          | À faire |          |
+| ✔   | Tâche                                                                      | Qui       | Statut   | Remarque |
+| --- | -------------------------------------------------------------------------- | --------- | -------- | -------- |
+| [x] | Dépôt Git créé et partagé avec l'enseignant                                | Sarobidy  | Fait     |          |
+| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Stephanie | Fait     |          |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Stephanie | Fait     |          |
+| [ ] | Connexion à la base configurée et testée                                   |           | À faire  |          |
+| [ ] | Répartition des tâches entre les deux membres du binôme                    |           | À faire  |          |
+| [ ] | Lecture complète du sujet et liste des questions au besoin                 |           | En cours |          |
+|     |                                                                            |           |          |          |
 
 ## 1. Conception de la base de données
 

@@ -26,5 +26,10 @@ $router->group('', function(Router $router) use ($app) {
 		$router->get('/users/@id:[0-9]', [ ApiExampleController::class, 'getUser' ]);
 		$router->post('/users/@id:[0-9]', [ ApiExampleController::class, 'updateUser' ]);
 	});
+
+	$router->get('/test-db', function() use ($app) {
+    	$motos = $app->db()->fetchAll('SELECT * FROM moto');
+    	echo '<pre>'; print_r($motos); echo '</pre>';
+	});
 	
 }, [ SecurityHeadersMiddleware::class ]);

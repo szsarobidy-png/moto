@@ -25,21 +25,12 @@
 | Lien du dépôt Git                 | https://github.com/szsarobidy-png/moto.git   |
 | Date de dernière mise à jour      | 14/12/2026                                   |
 
-## Répartition du travail
-
-| Membre    | Responsabilités principales                                                                                          |
-| --------- | -------------------------------------------------------------------------------------------------------------------- |
-| Sarobidy  | Base de données (MLD, tables de référence, distances), requêtes SQL (liste journalière, pannes, salaire), pages de bénéfices / rentabilité / pannes |
-| Stephanie | Tables tournées / pannes / paramètres, jeu de données, formulaires de saisie, calcul et pages du salaire, page liste journalière, menu, README |
-| Les deux  | Règles de gestion, MCD, lecture du sujet, routes, tests de bout en bout, révision finale                              |
-
-Ordre conseillé : Sarobidy livre `create_tables.sql` en premier, Stephanie enchaîne avec `insert_data.sql` et les formulaires, puis chacun fait ses requêtes et ses pages.
 
 ## Avancement global
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
-| 0. Préparation                         | 4/ 6                                |
+| 0. Préparation                         | 5/ 6                                |
 | 1. Conception de la base               | 0/ 8                                |
 | 2. Jeu de données de test              | 0/ 6                                |
 | 3. Saisie des tournées                 | 0/ 5                                |
@@ -58,7 +49,7 @@ Ordre conseillé : Sarobidy livre `create_tables.sql` en premier, Stephanie ench
 | [x] | Dépôt Git créé et partagé avec l'enseignant                                | Sarobidy  | Fait     |                       |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Stephanie | Fait     |                       |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Stephanie | Fait     |                       |
-| [ ] | Connexion à la base configurée et testée                                   | Sarobidy  | Fait     | Config dans `config/` |
+| [x] | Connexion à la base configurée et testée                                   | Sarobidy  | Fait     | Config dans `config/` |
 | [x] | Répartition des tâches entre les deux membres du binôme                    | Sarobidy  | Fait     | Voir ce fichier       |
 | [ ] | Lecture complète du sujet et liste des questions au besoin                 | Les deux  | En cours |                       |
 

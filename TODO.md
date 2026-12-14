@@ -25,46 +25,55 @@
 | Lien du dépôt Git                 | https://github.com/szsarobidy-png/moto.git   |
 | Date de dernière mise à jour      | 14/12/2026                                   |
 
+## Répartition du travail
+
+| Membre    | Responsabilités principales                                                                                          |
+| --------- | -------------------------------------------------------------------------------------------------------------------- |
+| Sarobidy  | Base de données (MLD, tables de référence, distances), requêtes SQL (liste journalière, pannes, salaire), pages de bénéfices / rentabilité / pannes |
+| Stephanie | Tables tournées / pannes / paramètres, jeu de données, formulaires de saisie, calcul et pages du salaire, page liste journalière, menu, README |
+| Les deux  | Règles de gestion, MCD, lecture du sujet, routes, tests de bout en bout, révision finale                              |
+
+Ordre conseillé : Sarobidy livre `create_tables.sql` en premier, Stephanie enchaîne avec `insert_data.sql` et les formulaires, puis chacun fait ses requêtes et ses pages.
+
 ## Avancement global
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
-| 0. Préparation                         | 1/ 6                                |
-| 1. Conception de la base               | / 8                                 |
-| 2. Jeu de données de test              | / 6                                 |
-| 3. Saisie des tournées                 | / 5                                 |
-| 4. Requêtes : bénéfices et rentabilité | / 6                                 |
-| 5. Pannes et disponibilité             | / 5                                 |
-| 6. Salaire des livreurs                | / 7                                 |
-| 7. Application web (Flight MVC)        | / 7                                 |
-| 8. Finalisation                        | / 5                                 |
+| 0. Préparation                         | 4/ 6                                |
+| 1. Conception de la base               | 0/ 8                                |
+| 2. Jeu de données de test              | 0/ 6                                |
+| 3. Saisie des tournées                 | 0/ 5                                |
+| 4. Requêtes : bénéfices et rentabilité | 0/ 6                                |
+| 5. Pannes et disponibilité             | 0/ 5                                |
+| 6. Salaire des livreurs                | 0/ 7                                |
+| 7. Application web (Flight MVC)        | 0/ 7                                |
+| 8. Finalisation                        | 0/ 5                                |
 
 ---
 
 ## 0. Préparation
 
-| ✔   | Tâche                                                                      | Qui       | Statut   | Remarque |
-| --- | -------------------------------------------------------------------------- | --------- | -------- | -------- |
-| [x] | Dépôt Git créé et partagé avec l'enseignant                                | Sarobidy  | Fait     |          |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Stephanie | Fait     |          |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Stephanie | Fait     |          |
-| [ ] | Connexion à la base configurée et testée                                   |           | À faire  |          |
-| [ ] | Répartition des tâches entre les deux membres du binôme                    |           | À faire  |          |
-| [ ] | Lecture complète du sujet et liste des questions au besoin                 |           | En cours |          |
-|     |                                                                            |           |          |          |
+| ✔   | Tâche                                                                      | Qui       | Statut   | Remarque              |
+| --- | -------------------------------------------------------------------------- | --------- | -------- | --------------------- |
+| [x] | Dépôt Git créé et partagé avec l'enseignant                                | Sarobidy  | Fait     |                       |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Stephanie | Fait     |                       |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Stephanie | Fait     |                       |
+| [ ] | Connexion à la base configurée et testée                                   | Stephanie | À faire  | Config dans `config/` |
+| [x] | Répartition des tâches entre les deux membres du binôme                    | Sarobidy  | Fait     | Voir ce fichier       |
+| [ ] | Lecture complète du sujet et liste des questions au besoin                 | Les deux  | En cours |                       |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Les deux | À faire | À faire ensemble |
+| [ ] | Modèle conceptuel de données (MCD) dessiné | Les deux | À faire | À faire ensemble |
+| [ ] | Modèle logique de données (MLD) rédigé | Sarobidy | À faire | Après le MCD |
+| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Sarobidy | À faire | |
+| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Sarobidy | À faire | |
+| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Stephanie | À faire | |
+| [ ] | Table des pannes de moto (date de début, date de fin) | Stephanie | À faire | |
+| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | Stephanie | À faire | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -72,34 +81,34 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [ ] | Script `insert_data.sql` créé | Stephanie | À faire | |
+| [ ] | Au moins 4 motos et 4 livreurs | Stephanie | À faire | |
+| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Sarobidy | À faire | |
+| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Sarobidy | À faire | |
+| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Sarobidy | À faire | |
+| [ ] | Pannes insérées, dont une qui chevauche deux mois | Stephanie | À faire | |
 
 ## 3. Saisie des tournées
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| [ ] | Formulaire de saisie : date et heure de début | Stephanie | À faire | |
+| [ ] | Formulaire de saisie : date et heure de fin | Stephanie | À faire | |
+| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Stephanie | À faire | |
+| [ ] | Formulaire de saisie : montant du carburant | Stephanie | À faire | |
+| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Sarobidy | À faire | Requête de vérification + message d'erreur |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | 1. Liste par jour des motos et du livreur correspondant | | À faire | |
-| [ ] | 1.a Colonne « kilomètres effectués » | | À faire | |
-| [ ] | 1.b Colonne « montant recette » | | À faire | |
-| [ ] | 1.c Colonne « montant carburant » | | À faire | |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | | À faire | |
-| [ ] | 3. Total du montant bénéfice par jour | | À faire | |
-| [ ] | 4. Tournées les plus rentables par jour | | À faire | |
+| [ ] | 1. Liste par jour des motos et du livreur correspondant | Sarobidy | À faire | |
+| [ ] | 1.a Colonne « kilomètres effectués » | Sarobidy | À faire | |
+| [ ] | 1.b Colonne « montant recette » | Sarobidy | À faire | |
+| [ ] | 1.c Colonne « montant carburant » | Sarobidy | À faire | |
+| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Stephanie | À faire | |
+| [ ] | 3. Total du montant bénéfice par jour | Stephanie | À faire | |
+| [ ] | 4. Tournées les plus rentables par jour | Stephanie | À faire | |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
@@ -107,23 +116,23 @@ Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dan
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie d'une période de panne pour une moto | | À faire | |
-| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date) | | À faire | |
-| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | | À faire | |
-| [ ] | Cas testé : panne à cheval sur deux mois | | À faire | |
-| [ ] | Résultats vérifiés à la main sur un exemple | | À faire | |
+| [ ] | Saisie d'une période de panne pour une moto | Stephanie | À faire | |
+| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date) | Sarobidy | À faire | |
+| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | Sarobidy | À faire | |
+| [ ] | Cas testé : panne à cheval sur deux mois | Sarobidy | À faire | |
+| [ ] | Résultats vérifiés à la main sur un exemple | Les deux | À faire | Se relire mutuellement |
 
 ## 6. Salaire des livreurs
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie du versement minimum par moto | | À faire | |
-| [ ] | Versement du jour = total des recettes de la moto pour la journée | | À faire | |
-| [ ] | Règle : 25 % du versement si versement ≥ minimum | | À faire | |
-| [ ] | Règle : 8 % du versement si versement < minimum | | À faire | |
-| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | | À faire | |
-| [ ] | Affichage du salaire journalier de chaque livreur | | À faire | |
-| [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | | À faire | |
+| [ ] | Saisie du versement minimum par moto | Stephanie | À faire | |
+| [ ] | Versement du jour = total des recettes de la moto pour la journée | Sarobidy | À faire | |
+| [ ] | Règle : 25 % du versement si versement ≥ minimum | Sarobidy | À faire | |
+| [ ] | Règle : 8 % du versement si versement < minimum | Sarobidy | À faire | |
+| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | Stephanie | À faire | |
+| [ ] | Affichage du salaire journalier de chaque livreur | Stephanie | À faire | |
+| [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | Sarobidy | À faire | |
 
 Indice de conception : conserver l'historique des paramètres avec une date d'application, ou enregistrer le pourcentage utilisé au moment du calcul.
 
@@ -131,23 +140,23 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Routes définies et documentées | | À faire | |
-| [ ] | Page liste journalière motos / livreurs (requête 1) | | À faire | |
-| [ ] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3) | | À faire | |
-| [ ] | Page des tournées les plus rentables par jour (requête 4) | | À faire | |
-| [ ] | Pages pannes : saisie, motos disponibles, taux de pannes | | À faire | |
-| [ ] | Page salaire journalier et page de paramétrage des pourcentages | | À faire | |
-| [ ] | Navigation entre les pages (menu) | | À faire | |
+| [ ] | Routes définies et documentées | Les deux | À faire | |
+| [ ] | Page liste journalière motos / livreurs (requête 1) | Stephanie | À faire | |
+| [ ] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3) | Sarobidy | À faire | |
+| [ ] | Page des tournées les plus rentables par jour (requête 4) | Sarobidy | À faire | |
+| [ ] | Pages pannes : saisie, motos disponibles, taux de pannes | Sarobidy | À faire | |
+| [ ] | Page salaire journalier et page de paramétrage des pourcentages | Stephanie | À faire | |
+| [ ] | Navigation entre les pages (menu) | Stephanie | À faire | |
 
 ## 8. Finalisation
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Application testée de bout en bout avec le jeu de données | | À faire | |
-| [ ] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` | | À faire | |
-| [ ] | `README.md` : installation, identifiants de test, répartition du travail | | À faire | |
-| [ ] | Dernier commit poussé avant l'heure limite | | À faire | |
-| [ ] | Les deux membres du binôme sont capables d'expliquer toutes les requêtes | | À faire | |
+| [ ] | Application testée de bout en bout avec le jeu de données | Les deux | À faire | |
+| [ ] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` | Sarobidy | À faire | |
+| [ ] | `README.md` : installation, identifiants de test, répartition du travail | Stephanie | À faire | |
+| [ ] | Dernier commit poussé avant l'heure limite | Sarobidy | À faire | |
+| [ ] | Les deux membres du binôme sont capables d'expliquer toutes les requêtes | Les deux | À faire | Chacun explique les requêtes de l'autre |
 
 ---
 
@@ -155,8 +164,6 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 | Date | Travail réalisé | Difficultés rencontrées | Prochaine étape |
 |---|---|---|---|
+| 14/12/2026 | Répartition des tâches entre Stephanie et Sarobidy | | Règles de gestion + MCD ensemble |
 | | | | |
 | | | | |
-| | | | |
-
-

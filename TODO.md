@@ -58,7 +58,7 @@ Ordre conseillé : Sarobidy livre `create_tables.sql` en premier, Stephanie ench
 | [x] | Dépôt Git créé et partagé avec l'enseignant                                | Sarobidy  | Fait     |                       |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Stephanie | Fait     |                       |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Stephanie | Fait     |                       |
-| [ ] | Connexion à la base configurée et testée                                   | Stephanie | À faire  | Config dans `config/` |
+| [ ] | Connexion à la base configurée et testée                                   | Sarobidy  | Fait     | Config dans `config/` |
 | [x] | Répartition des tâches entre les deux membres du binôme                    | Sarobidy  | Fait     | Voir ce fichier       |
 | [ ] | Lecture complète du sujet et liste des questions au besoin                 | Les deux  | En cours |                       |
 

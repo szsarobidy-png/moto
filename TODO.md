@@ -39,7 +39,7 @@ Ordre conseillé : Sarobidy livre `create_tables.sql` en premier, Stephanie ench
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
-| 0. Préparation                         | 3/ 6                                |
+| 0. Préparation                         | 4/ 6                                |
 | 1. Conception de la base               | 0/ 8                                |
 | 2. Jeu de données de test              | 0/ 6                                |
 | 3. Saisie des tournées                 | 0/ 5                                |
@@ -53,14 +53,14 @@ Ordre conseillé : Sarobidy livre `create_tables.sql` en premier, Stephanie ench
 
 ## 0. Préparation
 
-| ✔   | Tâche                                                                      | Qui       | Statut   | Remarque |
-| --- | -------------------------------------------------------------------------- | --------- | -------- | -------- |
-| [x] | Dépôt Git créé et partagé avec l'enseignant                                | Sarobidy  | Fait     |          |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Stephanie | Fait     |          |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Stephanie | Fait     |          |
-| [ ] | Connexion à la base configurée et testée                                   | Sarobidy  | À faire  | Config dans `config/` |
-| [ ] | Répartition des tâches entre les deux membres du binôme                    | Les deux  | Fait     | Voir ce fichier |
-| [ ] | Lecture complète du sujet et liste des questions au besoin                 | Les deux  | En cours |          |
+| ✔   | Tâche                                                                      | Qui       | Statut   | Remarque              |
+| --- | -------------------------------------------------------------------------- | --------- | -------- | --------------------- |
+| [x] | Dépôt Git créé et partagé avec l'enseignant                                | Sarobidy  | Fait     |                       |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Stephanie | Fait     |                       |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Stephanie | Fait     |                       |
+| [ ] | Connexion à la base configurée et testée                                   | Stephanie | À faire  | Config dans `config/` |
+| [x] | Répartition des tâches entre les deux membres du binôme                    | Sarobidy  | Fait     | Voir ce fichier       |
+| [ ] | Lecture complète du sujet et liste des questions au besoin                 | Les deux  | En cours |                       |
 
 ## 1. Conception de la base de données
 

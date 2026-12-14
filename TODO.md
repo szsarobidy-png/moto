@@ -30,7 +30,7 @@
 
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
-| 0. Préparation                         | 5/ 6                                |
+| 0. Préparation                         | 6/ 6                                |
 | 1. Conception de la base               | 0/ 8                                |
 | 2. Jeu de données de test              | 0/ 6                                |
 | 3. Saisie des tournées                 | 0/ 5                                |
@@ -51,7 +51,7 @@
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Stephanie | Fait     |                       |
 | [x] | Connexion à la base configurée et testée                                   | Sarobidy  | Fait     | Config dans `config/` |
 | [x] | Répartition des tâches entre les deux membres du binôme                    | Sarobidy  | Fait     | Voir ce fichier       |
-| [ ] | Lecture complète du sujet et liste des questions au besoin                 | Les deux  | En cours |                       |
+| [x] | Lecture complète du sujet et liste des questions au besoin                 | Les deux  | En cours |                       |
 
 ## 1. Conception de la base de données
 

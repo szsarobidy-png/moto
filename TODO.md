@@ -64,16 +64,16 @@ Ordre conseillé : Sarobidy livre `create_tables.sql` en premier, Stephanie ench
 
 ## 1. Conception de la base de données
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Les deux | À faire | À faire ensemble |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | Les deux | À faire | À faire ensemble |
-| [ ] | Modèle logique de données (MLD) rédigé | Sarobidy | À faire | Après le MCD |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Sarobidy | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Sarobidy | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Stephanie | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | Stephanie | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | Stephanie | À faire | |
+| ✔   | Tâche                                                                                              | Qui       | Statut  | Remarque         |
+| --- | -------------------------------------------------------------------------------------------------- | --------- | ------- | ---------------- |
+| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Les deux  | À faire | À faire ensemble |
+| [ ] | Modèle conceptuel de données (MCD) dessiné                                                         | Les deux  | À faire | À faire ensemble |
+| [ ] | Modèle logique de données (MLD) rédigé                                                             | Sarobidy  | À faire | Après le MCD     |
+| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Sarobidy  | À faire |                  |
+| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Sarobidy  | À faire |                  |
+| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Stephanie | À faire |                  |
+| [ ] | Table des pannes de moto (date de début, date de fin)                                              | Stephanie | À faire |                  |
+| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Stephanie | À faire |                  |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 

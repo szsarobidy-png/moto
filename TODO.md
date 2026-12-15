@@ -31,13 +31,13 @@
 | Partie                                 | Progression (cases cochées / total) |
 | -------------------------------------- | ----------------------------------- |
 | 0. Préparation                         | 6/ 6                                |
-| 1. Conception de la base               | 0/ 8                                |
-| 2. Jeu de données de test              | 0/ 6                                |
+| 1. Conception de la base               | 5/ 8                                |
+| 2. Jeu de données de test              | 6/ 6                                |
 | 3. Saisie des tournées                 | 0/ 5                                |
 | 4. Requêtes : bénéfices et rentabilité | 0/ 6                                |
-| 5. Pannes et disponibilité             | 0/ 5                                |
-| 6. Salaire des livreurs                | 0/ 7                                |
-| 7. Application web (Flight MVC)        | 0/ 7                                |
+| 5. Pannes et disponibilité             | 3/ 5                                |
+| 6. Salaire des livreurs                | 3/ 7                                |
+| 7. Application web (Flight MVC)        | 1/ 7                                |
 | 8. Finalisation                        | 0/ 5                                |
 
 ---
@@ -60,11 +60,11 @@
 | [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Les deux  | À faire | À faire ensemble |
 | [ ] | Modèle conceptuel de données (MCD) dessiné                                                         | Les deux  | À faire | À faire ensemble |
 | [ ] | Modèle logique de données (MLD) rédigé                                                             | Sarobidy  | À faire | Après le MCD     |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Sarobidy  | À faire |                  |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Sarobidy  | À faire |                  |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Stephanie | À faire |                  |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                              | Stephanie | À faire |                  |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Stephanie | À faire |                  |
+| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Sarobidy  | Fait |                  |
+| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Sarobidy  | Fait |                  |
+| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Stephanie | Fait |                  |
+| [ ] | Table des pannes de moto (date de début, date de fin)                                              | Stephanie | Fait |                  |
+| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Stephanie | Fait |                  |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 

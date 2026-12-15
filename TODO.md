@@ -156,5 +156,5 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 | Date | Travail réalisé | Difficultés rencontrées | Prochaine étape |
 |---|---|---|---|
 | 14/12/2026 | Répartition des tâches entre Stephanie et Sarobidy | | Règles de gestion + MCD ensemble |
-| | | | |
+| 15/12/2026 | Base MySQL créée et chargée (23 tournées), requêtes SQL 1 à 6 testées, connexion Flight/MySQL, page liste journalière | Extension pdo_mysql manquante, host de config | Pages bénéfice par moto / par jour, puis formulaires de saisie|
 | | | | |

@@ -59,25 +59,25 @@
 | --- | -------------------------------------------------------------------------------------------------- | --------- | ------- | ---------------- |
 | [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Les deux  | À faire | À faire ensemble |
 | [ ] | Modèle conceptuel de données (MCD) dessiné                                                         | Les deux  | À faire | À faire ensemble |
-| [ ] | Modèle logique de données (MLD) rédigé                                                             | Sarobidy  | À faire | Après le MCD     |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Sarobidy  | À faire |                  |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Sarobidy  | À faire |                  |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Stephanie | À faire |                  |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                              | Stephanie | À faire |                  |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Stephanie | À faire |                  |
+| [x] | Modèle logique de données (MLD) rédigé                                                             | Sarobidy  | Fait    | Après le MCD     |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Sarobidy  | Fait    |                  |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Sarobidy  | Fait    |                  |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Stephanie | Fait    |                  |
+| [x] | Table des pannes de moto (date de début, date de fin)                                              | Stephanie | Fait    |                  |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Stephanie | Fait    |                  |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
 ## 2. Jeu de données de test
 
-| ✔   | Tâche                                                                         | Qui       | Statut  | Remarque |
-| --- | ----------------------------------------------------------------------------- | --------- | ------- | -------- |
-| [ ] | Script `insert_data.sql` créé                                                 | Stephanie | À faire |          |
-| [ ] | Au moins 4 motos et 4 livreurs                                                | Stephanie | À faire |          |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | Sarobidy  | À faire |          |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | Sarobidy  | À faire |          |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Sarobidy  | À faire |          |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois                             | Stephanie | À faire |          |
+| ✔   | Tâche                                                                         | Qui       | Statut | Remarque |
+| --- | ----------------------------------------------------------------------------- | --------- | ------ | -------- |
+| [x] | Script `insert_data.sql` créé                                                 | Stephanie | Fait   |          |
+| [x] | Au moins 4 motos et 4 livreurs                                                | Stephanie | Fait   |          |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | Sarobidy  | Fait   |          |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | Sarobidy  | Fait   |          |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Sarobidy  | Fait   |          |
+| [x] | Pannes insérées, dont une qui chevauche deux mois                             | Stephanie | Fait   |          |
 
 ## 3. Saisie des tournées
 
@@ -91,63 +91,63 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 4. Requêtes : bénéfices et rentabilité
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | 1. Liste par jour des motos et du livreur correspondant | Sarobidy | À faire | |
-| [ ] | 1.a Colonne « kilomètres effectués » | Sarobidy | À faire | |
-| [ ] | 1.b Colonne « montant recette » | Sarobidy | À faire | |
-| [ ] | 1.c Colonne « montant carburant » | Sarobidy | À faire | |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Stephanie | À faire | |
-| [ ] | 3. Total du montant bénéfice par jour | Stephanie | À faire | |
-| [ ] | 4. Tournées les plus rentables par jour | Stephanie | À faire | |
+| ✔   | Tâche                                                                      | Qui       | Statut | Remarque |
+| --- | -------------------------------------------------------------------------- | --------- | ------ | -------- |
+| [x] | 1. Liste par jour des motos et du livreur correspondant                    | Sarobidy  | Fait   |          |
+| [x] | 1.a Colonne « kilomètres effectués »                                       | Sarobidy  | Fait   |          |
+| [x] | 1.b Colonne « montant recette »                                            | Sarobidy  | Fait   |          |
+| [x] | 1.c Colonne « montant carburant »                                          | Sarobidy  | Fait   |          |
+| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Stephanie | Fait   |          |
+| [x] | 3. Total du montant bénéfice par jour                                      | Stephanie | Fait   |          |
+| [x] | 4. Tournées les plus rentables par jour                                    | Stephanie | Fait   |          |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
 ## 5. Pannes et disponibilité
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Saisie d'une période de panne pour une moto | Stephanie | À faire | |
-| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date) | Sarobidy | À faire | |
-| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | Sarobidy | À faire | |
-| [ ] | Cas testé : panne à cheval sur deux mois | Sarobidy | À faire | |
-| [ ] | Résultats vérifiés à la main sur un exemple | Les deux | À faire | Se relire mutuellement |
+| ✔   | Tâche                                                                                        | Qui       | Statut   | Remarque               |
+| --- | -------------------------------------------------------------------------------------------- | --------- | -------- | ---------------------- |
+| [ ] | Saisie d'une période de panne pour une moto                                                  | Stephanie | À faire  |                        |
+| [x] | 1. Motos disponibles à une date donnée (non en panne à cette date)                           | Sarobidy  | Fait     |                        |
+| [x] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | Sarobidy  | Fait     |                        |
+| [x] | Cas testé : panne à cheval sur deux mois                                                     | Sarobidy  | Fait     |                        |
+| [ ] | Résultats vérifiés à la main sur un exemple                                                  | Les deux  | En cours | Se relire mutuellement |
 
 ## 6. Salaire des livreurs
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Saisie du versement minimum par moto | Stephanie | À faire | |
-| [ ] | Versement du jour = total des recettes de la moto pour la journée | Sarobidy | À faire | |
-| [ ] | Règle : 25 % du versement si versement ≥ minimum | Sarobidy | À faire | |
-| [ ] | Règle : 8 % du versement si versement < minimum | Sarobidy | À faire | |
-| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | Stephanie | À faire | |
-| [ ] | Affichage du salaire journalier de chaque livreur | Stephanie | À faire | |
-| [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | Sarobidy | À faire | |
+| ✔   | Tâche                                                                                      | Qui       | Statut   | Remarque |
+| --- | ------------------------------------------------------------------------------------------ | --------- | -------- | -------- |
+| [ ] | Saisie du versement minimum par moto                                                       | Stephanie | À faire  |          |
+| [x] | Versement du jour = total des recettes de la moto pour la journée                          | Sarobidy  | Fait     |          |
+| [x] | Règle : 25 % du versement si versement ≥ minimum                                           | Sarobidy  | Fait     |          |
+| [x] | Règle : 8 % du versement si versement < minimum                                            | Sarobidy  | Fait     |          |
+| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application                                | Stephanie | À faire  |          |
+| [ ] | Affichage du salaire journalier de chaque livreur                                          | Stephanie | À faire  |          |
+| [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | Sarobidy  | En cours |          |
 
 Indice de conception : conserver l'historique des paramètres avec une date d'application, ou enregistrer le pourcentage utilisé au moment du calcul.
 
 ## 7. Application web (Flight MVC)
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Routes définies et documentées | Les deux | À faire | |
-| [ ] | Page liste journalière motos / livreurs (requête 1) | Stephanie | À faire | |
-| [ ] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3) | Sarobidy | À faire | |
-| [ ] | Page des tournées les plus rentables par jour (requête 4) | Sarobidy | À faire | |
-| [ ] | Pages pannes : saisie, motos disponibles, taux de pannes | Sarobidy | À faire | |
-| [ ] | Page salaire journalier et page de paramétrage des pourcentages | Stephanie | À faire | |
-| [ ] | Navigation entre les pages (menu) | Stephanie | À faire | |
+| ✔   | Tâche                                                           | Qui       | Statut   | Remarque |
+| --- | --------------------------------------------------------------- | --------- | -------- | -------- |
+| [ ] | Routes définies et documentées                                  | Les deux  | En cours |          |
+| [x] | Page liste journalière motos / livreurs (requête 1)             | Stephanie | Fait     |          |
+| [ ] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3)  | Sarobidy  | À faire  |          |
+| [ ] | Page des tournées les plus rentables par jour (requête 4)       | Sarobidy  | À faire  |          |
+| [ ] | Pages pannes : saisie, motos disponibles, taux de pannes        | Sarobidy  | À faire  |          |
+| [ ] | Page salaire journalier et page de paramétrage des pourcentages | Stephanie | À faire  |          |
+| [ ] | Navigation entre les pages (menu)                               | Stephanie | À faire  |          |
 
 ## 8. Finalisation
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Application testée de bout en bout avec le jeu de données | Les deux | À faire | |
-| [ ] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` | Sarobidy | À faire | |
-| [ ] | `README.md` : installation, identifiants de test, répartition du travail | Stephanie | À faire | |
-| [ ] | Dernier commit poussé avant l'heure limite | Sarobidy | À faire | |
-| [ ] | Les deux membres du binôme sont capables d'expliquer toutes les requêtes | Les deux | À faire | Chacun explique les requêtes de l'autre |
+| ✔   | Tâche                                                                                      | Qui       | Statut  | Remarque                                |
+| --- | ------------------------------------------------------------------------------------------ | --------- | ------- | --------------------------------------- |
+| [ ] | Application testée de bout en bout avec le jeu de données                                  | Les deux  | À faire |                                         |
+| [ ] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` | Sarobidy  | À faire |                                         |
+| [ ] | `README.md` : installation, identifiants de test, répartition du travail                   | Stephanie | À faire |                                         |
+| [ ] | Dernier commit poussé avant l'heure limite                                                 | Sarobidy  | À faire |                                         |
+| [ ] | Les deux membres du binôme sont capables d'expliquer toutes les requêtes                   | Les deux  | À faire | Chacun explique les requêtes de l'autre |
 
 ---
 

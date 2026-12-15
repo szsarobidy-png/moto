@@ -59,9 +59,9 @@
 | --- | -------------------------------------------------------------------------------------------------- | --------- | ------- | ---------------- |
 | [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Les deux  | À faire | À faire ensemble |
 | [ ] | Modèle conceptuel de données (MCD) dessiné                                                         | Les deux  | À faire | À faire ensemble |
-| [ ] | Modèle logique de données (MLD) rédigé                                                             | Sarobidy  | À faire | Après le MCD     |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Sarobidy  | À faire |                  |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Sarobidy  | À faire |                  |
+| [x] | Modèle logique de données (MLD) rédigé                                                             | Sarobidy  | Fait    | Après le MCD     |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Sarobidy  | Fait    |                  |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Sarobidy  | Fait    |                  |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Stephanie | À faire |                  |
 | [ ] | Table des pannes de moto (date de début, date de fin)                                              | Stephanie | À faire |                  |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Stephanie | À faire |                  |
@@ -70,24 +70,24 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 2. Jeu de données de test
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | Stephanie | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | Stephanie | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Sarobidy | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Sarobidy | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Sarobidy | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | Stephanie | À faire | |
+| ✔   | Tâche                                                                         | Qui       | Statut  | Remarque |
+| --- | ----------------------------------------------------------------------------- | --------- | ------- | -------- |
+| [ ] | Script `insert_data.sql` créé                                                 | Stephanie | À faire |          |
+| [ ] | Au moins 4 motos et 4 livreurs                                                | Stephanie | À faire |          |
+| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | Sarobidy  | À faire |          |
+| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | Sarobidy  | À faire |          |
+| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Sarobidy  | À faire |          |
+| [ ] | Pannes insérées, dont une qui chevauche deux mois                             | Stephanie | À faire |          |
 
 ## 3. Saisie des tournées
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | Stephanie | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | Stephanie | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Stephanie | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | Stephanie | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Sarobidy | À faire | Requête de vérification + message d'erreur |
+| ✔   | Tâche                                                                                               | Qui       | Statut  | Remarque                                   |
+| --- | --------------------------------------------------------------------------------------------------- | --------- | ------- | ------------------------------------------ |
+| [ ] | Formulaire de saisie : date et heure de début                                                       | Stephanie | À faire |                                            |
+| [ ] | Formulaire de saisie : date et heure de fin                                                         | Stephanie | À faire |                                            |
+| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés)                         | Stephanie | À faire |                                            |
+| [ ] | Formulaire de saisie : montant du carburant                                                         | Stephanie | À faire |                                            |
+| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Sarobidy  | À faire | Requête de vérification + message d'erreur |
 
 ## 4. Requêtes : bénéfices et rentabilité
 

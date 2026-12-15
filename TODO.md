@@ -51,7 +51,7 @@
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Stephanie | Fait     |                       |
 | [x] | Connexion à la base configurée et testée                                   | Sarobidy  | Fait     | Config dans `config/` |
 | [x] | Répartition des tâches entre les deux membres du binôme                    | Sarobidy  | Fait     | Voir ce fichier       |
-| [x] | Lecture complète du sujet et liste des questions au besoin                 | Les deux  | En cours |                       |
+| [x] | Lecture complète du sujet et liste des questions au besoin                 | Les deux  | Fait |                       |
 
 ## 1. Conception de la base de données
 

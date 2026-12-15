@@ -4,6 +4,7 @@ use app\controllers\ApiExampleController;
 use app\middlewares\SecurityHeadersMiddleware;
 use flight\Engine;
 use flight\net\Router;
+use app\controllers\TourneeController;
 
 /** 
  * @var Router $router 
@@ -27,9 +28,6 @@ $router->group('', function(Router $router) use ($app) {
 		$router->post('/users/@id:[0-9]', [ ApiExampleController::class, 'updateUser' ]);
 	});
 
-	$router->get('/test-db', function() use ($app) {
-    	$motos = $app->db()->fetchAll('SELECT * FROM moto');
-    	echo '<pre>'; print_r($motos); echo '</pre>';
-	});
-	
+	$router->get('/tournees/jour', [ TourneeController::class, 'listeJournaliere' ]);
+
 }, [ SecurityHeadersMiddleware::class ]);
